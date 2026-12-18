@@ -1,7 +1,8 @@
 # MLLM Visual Reasoning Meta-Analysis
 
 **Title:** *A Multilevel Meta-Analysis of Visual Reasoning in Multimodal Large Language Models*
-**Author:** Piyush Sharma
+**Authors:** Piyush Sharma, Varsha Sahni, Rijwan Khan, Himanshu Gupta
+**Published in:** *Scientific Reports* **16**, 43191 (2026). DOI: [10.1038/s41598-026-72982-1](https://doi.org/10.1038/s41598-026-72982-1) (open access, CC BY 4.0)
 
 ## Overview
 
@@ -79,3 +80,17 @@ This will:
 
 - Python >= 3.9
 - NumPy, Pandas, SciPy, Matplotlib, Seaborn, Statsmodels, Scikit-learn
+
+## Citation
+
+```bibtex
+@article{sharma2026multilevel,
+  title   = {A multilevel meta-analysis of visual reasoning in multimodal large language models},
+  author  = {Sharma, Piyush and Sahni, Varsha and Khan, Rijwan and Gupta, Himanshu},
+  journal = {Scientific Reports},
+  volume  = {16},
+  pages   = {43191},
+  year    = {2026},
+  doi     = {10.1038/s41598-026-72982-1}
+}
+```
